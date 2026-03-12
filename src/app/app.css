@@ -1,0 +1,48 @@
+
+.pokedex-nav {
+    position: relative;
+    z-index: 1000;
+}
+
+.pokemon-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    margin: 40px auto;
+    max-width: 800px;
+    margin-top: 80px;
+}
+
+.pokemon-container img {
+    width: 200px;
+    height: auto;
+    cursor: pointer;
+    display: block;
+}
+
+.pokemon-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 350px;
+}
+
+.pokemon-text button {
+    margin-top: 10px;
+    width: 150px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pokemon-container img:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
